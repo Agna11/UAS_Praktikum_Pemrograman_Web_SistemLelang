@@ -25,5 +25,9 @@ Aplikasi ini memungkinkan pengguna untuk melakukan proses lelang secara online m
 5. Jalankan `php artisan migrate`
 6. Jalankan `php artisan serve`
 
-##Pengarang
+## Pengarang
+Kelompok 5
+- Salma Aulia Nisa (2306143)
+- Agna Fadia (2306145)
+- Regista Ristia Maulina (2306157)
 
